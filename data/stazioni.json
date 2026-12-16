@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-15T17:10:07.400310+00:00",
-  "totale": 399,
+  "aggiornato": "2026-12-16T19:12:06.945516+00:00",
+  "totale": 389,
   "stazioni": [
     {
       "codice": "TOS11000114",
@@ -118,15 +118,6 @@
       "quota": "107.00",
       "lat": 43.767706,
       "lng": 11.04835
-    },
-    {
-      "codice": "TOS10000530",
-      "nome": "Asciano Pisano",
-      "comune": "San Giuliano Terme",
-      "provincia": "PI",
-      "quota": "95.00",
-      "lat": 43.750075,
-      "lng": 10.476505
     },
     {
       "codice": "TOS01004007",
@@ -415,15 +406,6 @@
       "quota": "21.00",
       "lat": 43.93373,
       "lng": 10.281031
-    },
-    {
-      "codice": "TOS10000115",
-      "nome": "Camaiore I Frati",
-      "comune": "Camaiore",
-      "provincia": "LU",
-      "quota": "27.00",
-      "lat": 43.938297,
-      "lng": 10.292711
     },
     {
       "codice": "TOS01000611",
@@ -885,15 +867,6 @@
       "lng": 11.824883
     },
     {
-      "codice": "TOS10000681",
-      "nome": "Chianciano S. Elena",
-      "comune": "Chianciano Terme",
-      "provincia": "SI",
-      "quota": "490.00",
-      "lat": 43.056323,
-      "lng": 11.820214
-    },
-    {
       "codice": "TOS02000515",
       "nome": "Chiatri",
       "comune": "Lucca",
@@ -1045,15 +1018,6 @@
       "quota": "518.00",
       "lat": 43.959078,
       "lng": 11.070017
-    },
-    {
-      "codice": "TOS10000820",
-      "nome": "Fattoria Migliarina",
-      "comune": "Bucine",
-      "provincia": "AR",
-      "quota": "256.00",
-      "lat": 43.490482,
-      "lng": 11.631577
     },
     {
       "codice": "TOS10001500",
@@ -1299,15 +1263,6 @@
       "lng": 11.456191
     },
     {
-      "codice": "TOS10000250",
-      "nome": "Isola Santa",
-      "comune": "Stazzema",
-      "provincia": "LU",
-      "quota": "550.00",
-      "lat": 44.065802,
-      "lng": 10.314774
-    },
-    {
       "codice": "TOS01001269",
       "nome": "La Ferruccia",
       "comune": "Agliana",
@@ -1441,15 +1396,6 @@
       "quota": "0.00",
       "lat": 43.546256,
       "lng": 10.299632
-    },
-    {
-      "codice": "TOS10000511",
-      "nome": "Lucca (Orto Botanico)",
-      "comune": "Lucca",
-      "provincia": "LU",
-      "quota": "16.00",
-      "lat": 43.841821,
-      "lng": 10.511097
     },
     {
       "codice": "TOS02000512",
@@ -2082,15 +2028,6 @@
       "lng": 10.301054
     },
     {
-      "codice": "TOS30355400",
-      "nome": "Passo Radici",
-      "comune": "Castiglione di Garfagnana",
-      "provincia": "LU",
-      "quota": "1530.00",
-      "lat": 44.210107,
-      "lng": 10.48871
-    },
-    {
       "codice": "TOS11000106",
       "nome": "Passo Radici",
       "comune": "Castiglione di Garfagnana",
@@ -2098,6 +2035,15 @@
       "quota": "1637.00",
       "lat": 44.197079,
       "lng": 10.4867
+    },
+    {
+      "codice": "TOS30355400",
+      "nome": "Passo Radici",
+      "comune": "Castiglione di Garfagnana",
+      "provincia": "LU",
+      "quota": "1530.00",
+      "lat": 44.210107,
+      "lng": 10.48871
     },
     {
       "codice": "TOS03003200",
@@ -2199,15 +2145,6 @@
       "lng": 11.682147
     },
     {
-      "codice": "TOS10000090",
-      "nome": "Pietrasanta",
-      "comune": "Pietrasanta",
-      "provincia": "LU",
-      "quota": "4.50",
-      "lat": 43.94094,
-      "lng": 10.237099
-    },
-    {
       "codice": "TOS03000091",
       "nome": "Pietrasanta",
       "comune": "Pietrasanta",
@@ -2226,15 +2163,6 @@
       "lng": 10.589408
     },
     {
-      "codice": "TOS19000702",
-      "nome": "Pieve S. Stefano",
-      "comune": "Pieve Santo Stefano",
-      "provincia": "AR",
-      "quota": "434.00",
-      "lat": 43.669029,
-      "lng": 12.042798
-    },
-    {
       "codice": "TOS11000040",
       "nome": "Pieve S. Stefano",
       "comune": "Pieve Santo Stefano",
@@ -2242,6 +2170,15 @@
       "quota": "750.00",
       "lat": 43.673953,
       "lng": 12.101949
+    },
+    {
+      "codice": "TOS19000702",
+      "nome": "Pieve S. Stefano",
+      "comune": "Pieve Santo Stefano",
+      "provincia": "AR",
+      "quota": "434.00",
+      "lat": 43.669029,
+      "lng": 12.042798
     },
     {
       "codice": "TOS01000544",
@@ -2314,15 +2251,6 @@
       "quota": "82.00",
       "lat": 42.613681,
       "lng": 11.254882
-    },
-    {
-      "codice": "TOS10000290",
-      "nome": "Polla dei Gangheri",
-      "comune": "Gallicano",
-      "provincia": "LU",
-      "quota": "298.00",
-      "lat": 44.050111,
-      "lng": 10.397386
     },
     {
       "codice": "TOS02000075",
@@ -2568,15 +2496,6 @@
       "lng": 10.927028
     },
     {
-      "codice": "TOS10001970",
-      "nome": "Quercianella",
-      "comune": "Livorno",
-      "provincia": "LI",
-      "quota": "18.00",
-      "lat": 43.456633,
-      "lng": 10.370241
-    },
-    {
       "codice": "TOS11000513",
       "nome": "Quercianella",
       "comune": "Livorno",
@@ -2584,6 +2503,15 @@
       "quota": "244.00",
       "lat": 43.479562,
       "lng": 10.347686
+    },
+    {
+      "codice": "TOS10001970",
+      "nome": "Quercianella",
+      "comune": "Livorno",
+      "provincia": "LI",
+      "quota": "18.00",
+      "lat": 43.456633,
+      "lng": 10.370241
     },
     {
       "codice": "TOS01001284",
@@ -2917,15 +2845,6 @@
       "quota": "238.00",
       "lat": 43.905951,
       "lng": 10.592988
-    },
-    {
-      "codice": "TOS10000550",
-      "nome": "S. Rossore",
-      "comune": "Pisa",
-      "provincia": "PI",
-      "quota": "3.00",
-      "lat": 43.692783,
-      "lng": 10.344644
     },
     {
       "codice": "TOS11000035",
@@ -3277,15 +3196,6 @@
       "quota": "840.00",
       "lat": 44.028541,
       "lng": 10.275634
-    },
-    {
-      "codice": "TOS10000408",
-      "nome": "Tistino (Diga)",
-      "comune": "San Marcello Piteglio",
-      "provincia": "PT",
-      "quota": "520.00",
-      "lat": 44.080128,
-      "lng": 10.767208
     },
     {
       "codice": "TOS03004003",
