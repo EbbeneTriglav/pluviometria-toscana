@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-17T07:50:51.983633+00:00",
+  "aggiornato": "2026-12-17T14:41:27.517187+00:00",
   "totale": 389,
   "stazioni": [
     {
@@ -2496,15 +2496,6 @@
       "lng": 10.927028
     },
     {
-      "codice": "TOS11000513",
-      "nome": "Quercianella",
-      "comune": "Livorno",
-      "provincia": "LI",
-      "quota": "244.00",
-      "lat": 43.479562,
-      "lng": 10.347686
-    },
-    {
       "codice": "TOS10001970",
       "nome": "Quercianella",
       "comune": "Livorno",
@@ -2512,6 +2503,15 @@
       "quota": "18.00",
       "lat": 43.456633,
       "lng": 10.370241
+    },
+    {
+      "codice": "TOS11000513",
+      "nome": "Quercianella",
+      "comune": "Livorno",
+      "provincia": "LI",
+      "quota": "244.00",
+      "lat": 43.479562,
+      "lng": 10.347686
     },
     {
       "codice": "TOS01001284",
@@ -2622,15 +2622,6 @@
       "lng": 11.505724
     },
     {
-      "codice": "TOS03002531",
-      "nome": "Roccastrada",
-      "comune": "Roccastrada",
-      "provincia": "GR",
-      "quota": "504.00",
-      "lat": 43.016277,
-      "lng": 11.165185
-    },
-    {
       "codice": "TOS10002530",
       "nome": "Roccastrada",
       "comune": "Roccastrada",
@@ -2638,6 +2629,15 @@
       "quota": "482.00",
       "lat": 43.011206,
       "lng": 11.167608
+    },
+    {
+      "codice": "TOS03002531",
+      "nome": "Roccastrada",
+      "comune": "Roccastrada",
+      "provincia": "GR",
+      "quota": "504.00",
+      "lat": 43.016277,
+      "lng": 11.165185
     },
     {
       "codice": "TOS11000015",
