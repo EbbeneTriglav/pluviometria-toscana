@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-22T04:29:19.743156+00:00",
+  "aggiornato": "2026-12-22T12:12:20.505906+00:00",
   "totale": 387,
   "stazioni": [
     {
@@ -2154,15 +2154,6 @@
       "lng": 10.589408
     },
     {
-      "codice": "TOS11000040",
-      "nome": "Pieve S. Stefano",
-      "comune": "Pieve Santo Stefano",
-      "provincia": "AR",
-      "quota": "750.00",
-      "lat": 43.673953,
-      "lng": 12.101949
-    },
-    {
       "codice": "TOS19000702",
       "nome": "Pieve S. Stefano",
       "comune": "Pieve Santo Stefano",
@@ -2170,6 +2161,15 @@
       "quota": "434.00",
       "lat": 43.669029,
       "lng": 12.042798
+    },
+    {
+      "codice": "TOS11000040",
+      "nome": "Pieve S. Stefano",
+      "comune": "Pieve Santo Stefano",
+      "provincia": "AR",
+      "quota": "750.00",
+      "lat": 43.673953,
+      "lng": 12.101949
     },
     {
       "codice": "TOS01000544",
@@ -2181,15 +2181,6 @@
       "lng": 10.412004
     },
     {
-      "codice": "TOS11000014",
-      "nome": "Pitigliano",
-      "comune": "Pitigliano",
-      "provincia": "GR",
-      "quota": "300.00",
-      "lat": 42.635098,
-      "lng": 11.6543
-    },
-    {
       "codice": "TOS07000046",
       "nome": "Pitigliano",
       "comune": "Pitigliano",
@@ -2197,6 +2188,15 @@
       "quota": "157.00",
       "lat": 42.593492,
       "lng": 11.599649
+    },
+    {
+      "codice": "TOS11000014",
+      "nome": "Pitigliano",
+      "comune": "Pitigliano",
+      "provincia": "GR",
+      "quota": "300.00",
+      "lat": 42.635098,
+      "lng": 11.6543
     },
     {
       "codice": "TOS03001841",
@@ -2478,15 +2478,6 @@
       "lng": 10.927028
     },
     {
-      "codice": "TOS10001970",
-      "nome": "Quercianella",
-      "comune": "Livorno",
-      "provincia": "LI",
-      "quota": "18.00",
-      "lat": 43.456633,
-      "lng": 10.370241
-    },
-    {
       "codice": "TOS11000513",
       "nome": "Quercianella",
       "comune": "Livorno",
@@ -2494,6 +2485,15 @@
       "quota": "244.00",
       "lat": 43.479562,
       "lng": 10.347686
+    },
+    {
+      "codice": "TOS10001970",
+      "nome": "Quercianella",
+      "comune": "Livorno",
+      "provincia": "LI",
+      "quota": "18.00",
+      "lat": 43.456633,
+      "lng": 10.370241
     },
     {
       "codice": "TOS01001284",
@@ -2604,15 +2604,6 @@
       "lng": 11.505724
     },
     {
-      "codice": "TOS10002530",
-      "nome": "Roccastrada",
-      "comune": "Roccastrada",
-      "provincia": "GR",
-      "quota": "482.00",
-      "lat": 43.011206,
-      "lng": 11.167608
-    },
-    {
       "codice": "TOS03002531",
       "nome": "Roccastrada",
       "comune": "Roccastrada",
@@ -2620,6 +2611,15 @@
       "quota": "504.00",
       "lat": 43.016277,
       "lng": 11.165185
+    },
+    {
+      "codice": "TOS10002530",
+      "nome": "Roccastrada",
+      "comune": "Roccastrada",
+      "provincia": "GR",
+      "quota": "482.00",
+      "lat": 43.011206,
+      "lng": 11.167608
     },
     {
       "codice": "TOS11000015",
