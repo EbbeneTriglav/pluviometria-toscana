@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T07:17:11.878663+00:00",
+  "aggiornato": "2027-01-02T14:53:18.773063+00:00",
   "totale": 387,
   "stazioni": [
     {
@@ -2604,15 +2604,6 @@
       "lng": 11.505724
     },
     {
-      "codice": "TOS10002530",
-      "nome": "Roccastrada",
-      "comune": "Roccastrada",
-      "provincia": "GR",
-      "quota": "482.00",
-      "lat": 43.011206,
-      "lng": 11.167608
-    },
-    {
       "codice": "TOS03002531",
       "nome": "Roccastrada",
       "comune": "Roccastrada",
@@ -2620,6 +2611,15 @@
       "quota": "504.00",
       "lat": 43.016277,
       "lng": 11.165185
+    },
+    {
+      "codice": "TOS10002530",
+      "nome": "Roccastrada",
+      "comune": "Roccastrada",
+      "provincia": "GR",
+      "quota": "482.00",
+      "lat": 43.011206,
+      "lng": 11.167608
     },
     {
       "codice": "TOS11000015",
